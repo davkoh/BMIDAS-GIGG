@@ -1,0 +1,19 @@
+# --- Restricted data -------------------------------------------------------
+# Only the public subset (Data/BMIDAS_data_public.xlsx) is tracked.
+# The full dataset contains licensed survey series and must not be committed.
+Data/BMIDAS_data.xlsx
+Data/BMIDAS_data_restricted*
+Data/MF_FAME_full.xlsx
+
+# --- Model output ----------------------------------------------------------
+output/
+
+# --- MATLAB artefacts ------------------------------------------------------
+*.asv
+*.mat
+*.slxc
+slprj/
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
