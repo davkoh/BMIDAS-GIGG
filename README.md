@@ -22,9 +22,7 @@ Alternative specifications (horseshoe prior, Mogliani–Simoni MAL prior, no tre
 | Statistics and Machine Learning Toolbox | **required** — `gamrnd`, `quantile`, `pca`, `heatmap`, `tcdf` |
 | Parallel Computing Toolbox | **recommended** — the evaluation loop is a `parfor` over quarters (see [Running without the Parallel Computing Toolbox](#running-without-the-parallel-computing-toolbox)) |
 
-No compilation or external dependencies are needed.
 
----
 
 ## Repository layout
 
@@ -61,8 +59,6 @@ output/                      Created on first run; one sub-folder per specificat
    output/T_fixed_SV_OBS_fixed_SV_norm_BMIDAS_almon_gigg_hier_a_data_actlabmort_postspars_yes/
    ```
 
-The script sets `rng(1,'twister')` at the top, so runs are reproducible.
-
 ### First run: use a short test configuration
 
 The defaults (`MCMC = 1000`, `BURNIN = 1000`, full evaluation sample from 2007Q1) estimate the model separately for every quarter in the evaluation window and every release date within each quarter — this takes **hours**. To check that everything works end to end in a few minutes, temporarily set:
@@ -72,8 +68,6 @@ eval_full = 0;    % line ~106: evaluate only the latest quarter instead of the f
 MCMC      = 200;  % line ~273
 BURNIN    = 200;  % line ~274
 ```
-
-Then restore the defaults for a production run.
 
 ---
 
