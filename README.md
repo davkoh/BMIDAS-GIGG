@@ -1,8 +1,8 @@
-# BMIDAS-GIGG
+# BMIDAS-GIGG-toolbox
 
-MATLAB code for the Bayesian MIDAS models in **Kohns and Potjagailo (2025), _Flexible Bayesian MIDAS: time-variation, group-shrinkage and sparsity_**, *Journal of Business & Economic Statistics* 43(4), 1034–1050.
+A MATLAB toolbox for the Bayesian MIDAS models in **Kohns and Potjagailo (2025), _Flexible Bayesian MIDAS: time-variation, group-shrinkage and sparsity_**, *Journal of Business & Economic Statistics* 43(4), 1034–1050.
 
-The code runs a pseudo-real-time nowcasting exercise for UK GDP growth using a MIDAS regression with
+The toolbox runs a pseudo-real-time nowcasting exercise for UK GDP growth using a MIDAS regression with
 
 - a **stochastic-volatility trend-cycle decomposition** of the target,
 - a **GIGG (group-inverse-gamma-gamma) prior** on the MIDAS coefficients, giving group-level shrinkage across indicators and within-group shrinkage across lags,
@@ -10,7 +10,7 @@ The code runs a pseudo-real-time nowcasting exercise for UK GDP growth using a M
 
 and evaluates nowcasts along a stylised intra-quarter data release calendar.
 
-Alternative specifications (horseshoe prior, Mogliani–Simoni MAL prior, no trend, no stochastic volatility, U-MIDAS lag structure, Student-*t* errors) are all available as switches in `Main.m`.
+Alternative specifications (horseshoe prior, Mogliani–Simoni MAL prior, no trend, no stochastic volatility, U-MIDAS lag structure, Student-*t* errors) are all available as switches in `Main.m`, so the toolbox covers the full set of models reported in the paper.
 
 ---
 
@@ -24,7 +24,7 @@ Alternative specifications (horseshoe prior, Mogliani–Simoni MAL prior, no tre
 
 
 
-## Repository layout
+## Toolbox layout
 
 ```
 Main.m                       Main estimation + evaluation script  <- start here
@@ -39,10 +39,10 @@ output/                      Created on first run; one sub-folder per specificat
 
 ## Quick start
 
-1. Launch MATLAB and **set the working directory to the repository root**. This matters: `Main.m` resolves `output/`, `Data/` and `functions/` relative to the current directory.
+1. Launch MATLAB and **set the working directory to the toolbox root**. This matters: `Main.m` resolves `output/`, `Data/` and `functions/` relative to the current directory.
 
    ```matlab
-   cd /path/to/Bayesian-MIDAS
+   cd /path/to/BMIDAS-GIGG-toolbox
    ```
 
 2. Open and run the main script:
@@ -215,6 +215,8 @@ Released under the GNU General Public License v2.0 — see [LICENSE](LICENSE).
 ---
 
 ## Citation
+
+If you use this toolbox in your work, please cite:
 
 ```bibtex
 @article{kohns2025flexible,
