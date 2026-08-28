@@ -1,5 +1,7 @@
 # BMIDAS-GIGG-toolbox
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22149453.svg)](https://doi.org/10.5281/zenodo.22149453)
+
 A MATLAB toolbox for the Bayesian MIDAS models in **Kohns and Potjagailo (2025), _Flexible Bayesian MIDAS: time-variation, group-shrinkage and sparsity_**, *Journal of Business & Economic Statistics* 43(4), 1034–1050.
 
 The toolbox runs a pseudo-real-time nowcasting exercise for UK GDP growth using a MIDAS regression with
@@ -226,7 +228,22 @@ If you use this toolbox in your work, please cite:
   volume  = {43},
   number  = {4},
   pages   = {1034--1050},
-  year    = {2025}
+  year    = {2025},
+  doi     = {10.1080/07350015.2025.2467898}
+}
+```
+
+To cite the software itself, use the archived release on Zenodo. The DOI below
+is the *concept* DOI: it always resolves to the most recent version.
+
+```bibtex
+@software{bmidas_gigg_toolbox,
+  title     = {{BMIDAS-GIGG-toolbox}},
+  author    = {Kohns, David and Potjagailo, Galina},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.22149453},
+  url       = {https://doi.org/10.5281/zenodo.22149453}
 }
 ```
 

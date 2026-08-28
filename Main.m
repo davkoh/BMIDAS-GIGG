@@ -522,6 +522,12 @@ end
 fig1 = figure;
 k=[2;3;4];  % choose which periods to depict - periods(k)
 
+% Common y-limits across the plotted subsamples, derived from the data. These were fixed
+% at [0 1.5] for the first two panels, which silently pushed the whole GFC line off-axis on
+% any dataset whose crisis errors are larger than UK GDP's (Estonia's GFC RMSFE is ~4.6).
+rmsfe_ymax = 1.05 * max(cellfun(@(v) max(v(:)), rmsfe(k)));
+crps_ymax  = 1.05 * max(cellfun(@(v) max(v(:)), rtcrps(k)));
+
 t = tiledlayout(2,length(k), 'TileSpacing','compact', 'Padding','compact');
 
 for j=1:length(k) 
@@ -534,7 +540,7 @@ for j=1:length(k)
     ax1 = nexttile(j); % RMSFE
     plot(ax1, xVals, rmsfe{k(j)}, 'k', 'LineWidth', 2);
     if j==1,ylabel(ax1, 'RMSFE', 'FontSize', 16); end
-    if j<3,ylim([0;1.5]);end
+    ylim(ax1, [0, rmsfe_ymax]);
     set(ax1, 'FontSize', 12)
     title (periods(k(j),1))
 
@@ -542,7 +548,7 @@ for j=1:length(k)
     ax2 = nexttile(j+3);
     plot(ax2, xVals, rtcrps{k(j)}, 'k', 'LineWidth', 2);
     if j==1, ylabel(ax2, 'CRPS', 'FontSize', 16); end
-    if j<3,ylim([0;1.5]);end
+    ylim(ax2, [0, crps_ymax]);
     xlim(ax1, [1; max(nPeriods,1)]); xticks(ax1, xticks_vals); xticklabels(ax1, xtick_labels);
     xlim(ax2, [1; max(nPeriods,1)]);  xticks(ax2, xticks_vals); xticklabels(ax2, xtick_labels);
     set(ax2, 'FontSize', 12)

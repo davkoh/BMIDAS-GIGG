@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+title: BMIDAS-GIGG-toolbox
+message: >-
+  If you use this toolbox, please cite the accompanying paper
+  (see preferred-citation below). To cite a specific version of
+  the software itself, use the archived release DOI.
+type: software
+abstract: >-
+  A MATLAB toolbox for Bayesian MIDAS nowcasting with a
+  stochastic-volatility trend-cycle decomposition of the target, a
+  GIGG (group-inverse-gamma-gamma) prior giving group-level shrinkage
+  across indicators and within-group shrinkage across lags, and an
+  optional ex-post group sparsification step. Implements the full set
+  of specifications reported in Kohns and Potjagailo (2025).
+authors:
+  - family-names: Kohns
+    given-names: David
+    affiliation: Aalto University
+  - family-names: Potjagailo
+    given-names: Galina
+    affiliation: Bank of England
+repository-code: https://github.com/davkoh/BMIDAS-GIGG-toolbox
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22149453
+    description: >-
+      Concept DOI representing all versions of the software; always
+      resolves to the most recent release. Prefer this when citing
+      the toolbox in general.
+  - type: doi
+    value: 10.5281/zenodo.22149454
+    description: DOI for version 1.0.0.
+license: GPL-2.0-only
+version: 1.0.0
+date-released: '2026-08-28'
+keywords:
+  - Bayesian econometrics
+  - MIDAS
+  - nowcasting
+  - mixed-frequency data
+  - shrinkage priors
+  - stochastic volatility
+  - MATLAB
+preferred-citation:
+  type: article
+  title: 'Flexible Bayesian MIDAS: Time-Variation, Group-Shrinkage and Sparsity'
+  authors:
+    - family-names: Kohns
+      given-names: David
+      affiliation: Aalto University
+    - family-names: Potjagailo
+      given-names: Galina
+      affiliation: Bank of England
+  journal: Journal of Business & Economic Statistics
+  volume: 43
+  issue: 4
+  start: 1034
+  end: 1050
+  year: 2025
+  doi: 10.1080/07350015.2025.2467898
